@@ -2,6 +2,8 @@
 
 ## AI 管线 · 原画建筑生成低模
 
+[在线浏览](https://tmt2077.github.io/ai-architecture/projects/ai-architecture.html) · [直接查看三维模型](https://tmt2077.github.io/ai-architecture/projects/ai-architecture.html#model-view)
+
 六栋街景建筑共用一张 4K Trim Sheet。可对照原画和 UE 实拍，旋转模型查看四边面布线，逐步查看模块拼装、UV 布局与材质贴图。
 
 下载并解压整个仓库，打开 [index.html](index.html) 即可浏览。也可在仓库根目录运行 `python -m http.server 8000`，访问 http://localhost:8000/ 。交互式模型需要支持 WebGL 2 的现代浏览器。
